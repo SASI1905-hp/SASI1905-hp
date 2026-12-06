@@ -1,129 +1,113 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=900&color=3ECF8E&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Sasi+Meghana+%F0%9F%91%8B;AI+%26+ML+Student+%7C+Builder;Python+%C2%B7+C+%C2%B7+React+%C2%B7+TypeScript;I+build+things+that+actually+work" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=900&color=6C63FF&center=true&vCenter=true&width=760&lines=Hi%2C+I'm+Sasi+Meghana+%F0%9F%91%8B;I+build+AI+agents+and+ML+systems;Agentic+AI+%C2%B7+LangGraph+%C2%B7+RAG+%C2%B7+FastAPI;B.Tech+AI+%26+ML+%C2%B7+Aditya+University" alt="Typing SVG" />
 
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=SASI1905-hp&label=Profile%20Views&color=3ECF8E&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/SASI1905-hp?label=Followers&style=for-the-badge&color=3ECF8E)
-![Repos](https://img.shields.io/badge/Public%20Repos-5-3ECF8E?style=for-the-badge)
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
+</p>
 
 </div>
 
 ---
 
-## 👩‍💻 About Me
+## 👩‍💻 About me
 
-I'm a **B.Tech (AI & ML)** student at **Aditya University** who likes turning ideas into working software. My projects sit where **applied machine learning** meets **full-stack product building**: from a healthcare ML prototype to a real-time inventory platform built at a hackathon.
+I'm a **B.Tech (AI & ML)** student at **Aditya University**. My recent work centres on **agentic AI**: systems where an LLM plans, calls tools, checks real data and hands the final decision to a human when it matters. I also build classical ML and full-stack products, and I keep my fundamentals (C, C++, Python, DBMS, data structures) in regular practice.
 
-- 🧠 Building ML tools that are **honest about their limits**, with safety gating, evaluation metrics and clear disclaimers
-- 🏗️ Shipping **full-stack apps** with role-based access and real-time data
-- 📚 Strengthening my fundamentals in **C, C++, Python, DBMS and Data Structures**
-- 🤝 Always up for hackathons, collaborations and learning from people better than me
+What I care about in every project:
+
+- ✅ **Grounded answers**: agents that use real data and tools instead of guessing
+- 🧑‍⚖️ **Human-in-the-loop**: approval gates and safety checks where decisions have consequences
+- 🔍 **Transparency**: model metrics, explainable steps and honest limitations
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Featured projects
+
+### 🌾 [MandiMitra AI](https://github.com/SASI1905-hp/mandimitra-ai)
+**Autonomous vernacular mandi & harvest decision agent for smallholder farmers** · *Agentic AI & Automation*
+
+A farmer asks in **Telugu, Hindi or English**. The agent checks live mandi prices and the 7-day weather forecast, calculates **net profit after transport and spoilage costs**, and recommends one action: *Sell Locally*, *Reroute to Nearby Mandi* or *Cold Storage*, with a one-tap buyer alert.
+
+`Python` `FastAPI` `LangGraph` `Groq (Llama 3.3 & Whisper)` `Sarvam AI / Bhashini` `Agmarknet` `Open-Meteo` `React / Next.js` `Tailwind` `Telegram / WhatsApp`
+
+---
+
+### 🤖 [AI Agents & Agentic Workflows (DriveReady OPC 2026)](https://github.com/SASI1905-hp/24B11AI194_DriveReady_OPC_2026)
+**A hands-on build log: LLMs → RAG → LangChain → LangGraph → multi-agent systems** · *24 commits across a 9-day workshop*
+
+- **Prompting & structured outputs:** few-shot, Chain-of-Thought, JSON/Pydantic schemas
+- **RAG:** chunking, embeddings, vector stores (ChromaDB / FAISS), source-grounded answers
+- **LangChain & tool calling:** ReAct agent loops, external APIs and custom tools
+- **LangGraph:** stateful graphs with conditional routing and **human-in-the-loop approval gates**
+- **Multi-agent patterns:** supervisor/orchestrator, pipeline handoffs, critique loops
+- **Applied design:** an *Autonomous Invoice & Supplier Reconciliation Agent* combining LangGraph, RAG over supplier policies, SQL, three-way matching and human approval
+
+`LangGraph` `LangChain` `RAG` `Python` `SQL`
+
+---
 
 ### 🩺 [Intelligent Diabetes Diagnosis & Insulin Recommendation](https://github.com/SASI1905-hp/Internship_Project)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+**Internship project** · *Python · Streamlit · scikit-learn*
 
-An internship project: a **Streamlit app** that predicts diabetes type and suggests insulin guidance.
-
-- 🌲 **Random Forest** diagnosis model with a versioned, auto-rebuilding model cache
-- 🩸 Pre-diabetes **clinical rule flag** (HbA1c 5.7–6.4 or fasting glucose 100–125 mg/dL)
-- 🛡️ **Safety gating** for non-diabetic, pre-diabetic, low-confidence and review-required cases
-- 💉 Type 1 recommendations from **CGM readings**; Type 2 from a transparent **weight-based formula + glucose titration**
-- 📈 Full evaluation view: accuracy, precision, recall, F1 (weighted/macro), confusion matrix, ROC/AUC and feature contributions
-- ⚠️ Clearly documented as a **research prototype, not a medical device**
+- **Random Forest** diagnosis model with a versioned, auto-rebuilding model cache
+- **Safety gating:** pre-diabetes clinical rules (HbA1c 5.7–6.4, fasting glucose 100–125 mg/dL) and review-required handling for low-confidence cases
+- **Type 1** recommendations from CGM readings, **Type 2** from a transparent weight-based formula with glucose titration
+- Full evaluation: accuracy, precision, recall, F1, confusion matrix, ROC/AUC, feature contributions
+- States its own limits: a research prototype, not a medical device
 
 ---
 
-### 📦 [StockSense: Real-Time Inventory & Warehouse Management](https://github.com/SASI1905-hp/OdooxGCEThyderabadHackathon)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38BDF8?style=flat-square&logo=tailwindcss&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+### 📦 [StockSense: Real-time Inventory & Warehouse Management](https://github.com/SASI1905-hp/OdooxGCEThyderabadHackathon)
+**Odoo x GCET Hyderabad Hackathon 2026** · *team of 4 · React · TypeScript · Tailwind · Supabase*
 
-My team's entry for the **Odoo x GCET Hyderabad Hackathon 2026**: a live system of record that replaces spreadsheets and paper counts.
-
-- 📊 Real-time dashboard with low-stock alerts via **Supabase Realtime**
-- 📥📤🔄 Receipts, delivery orders, internal transfers and inventory adjustments
-- ✅ Manager **approval workflow** for adjustments above a configurable threshold
-- 🕓 Immutable **move-history audit trail** for every stock movement
-- 🔐 **Row-level security** and role-based access (Manager vs Staff) enforced at the database layer
+- Live dashboard with Supabase Realtime (no polling) and low-stock alerts
+- Receipts, deliveries and transfers that update stock automatically
+- Manager approval workflow for large inventory adjustments
+- Immutable move-history audit trail and **row-level security enforced in the database**
 
 ---
 
-### 🗂️ More Work
+### 📚 [academic-stuff](https://github.com/SASI1905-hp/academic-stuff)
+College lab programs organised by subject: **C, C++, Python, DBMS (SQL), data structures and the MERN stack**.
 
-| Repository | What's inside |
+---
+
+## 🛠️ Tech stack
+
+| Area | Tools |
 |---|---|
-| [**academic-stuff**](https://github.com/SASI1905-hp/academic-stuff) | My learning archive of 45+ commits: **C, C++, Python, DBMS and Data Structures** programs |
-| [**Mern_Programs**](https://github.com/SASI1905-hp/Mern_Programs) | A structured **12-week lab series** of MERN-stack practice programs |
+| **Languages** | Python · C · C++ · TypeScript · JavaScript · SQL |
+| **Agentic AI** | LangGraph · LangChain · RAG · tool calling · ReAct · multi-agent orchestration · human-in-the-loop |
+| **LLM & voice** | Groq (Llama 3.3, Whisper) · Sarvam AI / Bhashini |
+| **ML** | scikit-learn · Random Forest · model evaluation (F1, ROC/AUC) |
+| **Backend** | FastAPI · Supabase · PostgreSQL · Row-Level Security |
+| **Frontend** | React · Next.js · Tailwind CSS · shadcn/ui · Streamlit |
 
 ---
 
-## 🛠️ Tech Stack
+## 📊 GitHub stats
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38BDF8?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=SASI1905-hp&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-## 📊 GitHub Stats
+## 📫 Let's connect
+
+I'm open to **AI/ML and agentic-AI internships**, hackathon teams and collaborations.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=SASI1905-hp&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SASI1905-hp&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com?user=SASI1905-hp&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-</div>
-
----
-
-## 🎯 Currently
-
-- 🔭 Extending **StockSense** with barcode/QR scanning, low-stock email alerts and offline support
-- 🌱 Deepening my skills in **machine learning, full-stack development and databases**
-- 💡 Looking for **internships, hackathon teams and open-source projects** to contribute to
-
----
-
-## 📫 Let's Connect
-
-<div align="center">
-
-<!-- Replace the placeholders below with your own links -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sasi-meghana-konda-96b2a7354/)
-[![Email](https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kondasasimeghana@gmail.com)
-
-<br/>
-
-*"Make it work, make it right, make it clear."* ✨
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=3ECF8E&height=100&section=footer" width="100%" alt="footer wave" />
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 </div>
